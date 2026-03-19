@@ -1,0 +1,25 @@
+notebooklm_desktop/
+├── core/
+│   ├── __init__.py
+│   ├── notebooklm_wrapper.py
+│   └── session_manager.py
+├── ui/
+│   ├── __init__.py
+│   ├── resources.py
+│   ├── widgets/
+│   │   ├── __init__.py
+│   │   ├── animated_button.py
+│   │   └── gradient_widget.py
+│   ├── main_window.py
+│   ├── login_dialog.py
+│   ├── notebooks_page.py
+│   ├── chat_page.py
+│   └── settings_page.py
+├── utils/
+│   ├── __init__.py
+│   ├── logger.py
+│   └── async_helpers.py
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore

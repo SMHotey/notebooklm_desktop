@@ -1,0 +1,7 @@
+PyQt6>=6.4.0
+qasync>=0.23.0
+playwright>=1.35.0
+qtawesome>=1.2.0
+loguru>=0.7.0
+cryptography>=39.0.0  # если понадобится для дополнительного шифрования
+SQLAlchemy~=2.0.48
